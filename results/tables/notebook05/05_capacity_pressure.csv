@@ -1,0 +1,10 @@
+instance,room,physical_capacity,committed_occupancy_per_night,available_capacity_per_night,peak_requested_candidate_demand,peak_expected_show_demand,target_pressure_ratio,achieved_pressure_ratio,capacity_target_clipped,candidate_room_nights,overloaded_nights_if_all_show
+low,A,150,126,24,21,15.766568306754653,0.9,0.875,False,193,0
+low,D,40,35,5,4,3.145095265819065,0.9,0.8,False,25,0
+low,F,5,0,5,5,3.489381464389825,0.9,1.0,True,22,0
+moderate,A,150,133,17,21,15.766568306754653,1.25,1.2352941176470589,False,193,5
+moderate,D,40,37,3,4,3.145095265819065,1.25,1.3333333333333333,False,25,1
+moderate,F,5,1,4,5,3.489381464389825,1.25,1.25,False,22,1
+high,A,150,137,13,21,15.766568306754653,1.6,1.6153846153846154,False,193,7
+high,D,40,37,3,4,3.145095265819065,1.6,1.3333333333333333,False,25,1
+high,F,5,2,3,5,3.489381464389825,1.6,1.6666666666666667,False,22,2

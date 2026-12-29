@@ -1,0 +1,52 @@
+{
+    "stage": "08A",
+    "status": "input_verification_complete",
+    "candidate": "planned_departure__random_forest__alpha_1.00",
+    "features": [
+        "lead_time",
+        "lead_time_log",
+        "stays_in_weekend_nights",
+        "stays_in_week_nights",
+        "total_nights",
+        "adults",
+        "children",
+        "babies",
+        "total_guests",
+        "arrival_weekday_sin",
+        "arrival_weekday_cos",
+        "reserved_room_type",
+        "meal",
+        "market_segment",
+        "distribution_channel",
+        "customer_type"
+    ],
+    "training_records": 14803,
+    "base_model_sha256": "6a4294008acfb783166acc46ed675ebec20b7c40f9545cc4701e487406b9af96",
+    "candidate_methods": [
+        "raw",
+        "sigmoid",
+        "isotonic"
+    ],
+    "calibrator_fitting_partition": "validation",
+    "method_selection_partition": "calibration",
+    "final_evaluation_partition": "test",
+    "selection_metric": "brier_score",
+    "tie_break_metric": "log_loss",
+    "tie_break_preference": [
+        "raw",
+        "sigmoid",
+        "isotonic"
+    ],
+    "metric_tolerance": 1e-12,
+    "refit_after_selection": false,
+    "base_model_refitted": false,
+    "calibrator_fitted": false,
+    "test_partition_loaded": false,
+    "limitations": [
+        "Validation was previously used during model development.",
+        "Calibration and later test populations may exhibit temporal distribution shift.",
+        "Earlier exploratory analyses inspected historical test-related information.",
+        "Historical features may differ from original booking-time snapshots.",
+        "Development predictions contain actual outcomes and are not optimizer inputs."
+    ]
+}

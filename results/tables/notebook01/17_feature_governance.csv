@@ -1,0 +1,33 @@
+feature,role,reason
+hotel,Scope,Primary hotel selection
+is_canceled,Target,Cancellation or no-show label
+lead_time,Candidate,Potential booking-time information; verify conservatively
+arrival_date_year,Candidate,Potential booking-time information; verify conservatively
+arrival_date_month,Candidate,Potential booking-time information; verify conservatively
+arrival_date_week_number,Candidate,Potential booking-time information; verify conservatively
+arrival_date_day_of_month,Candidate,Potential booking-time information; verify conservatively
+stays_in_weekend_nights,Candidate,Potential booking-time information; verify conservatively
+stays_in_week_nights,Candidate,Potential booking-time information; verify conservatively
+adults,Candidate,Potential booking-time information; verify conservatively
+children,Candidate,Potential booking-time information; verify conservatively
+babies,Candidate,Potential booking-time information; verify conservatively
+meal,Candidate,Potential booking-time information; verify conservatively
+country,Exclude/review,"Availability, amendments, identifiers or leakage uncertainty"
+market_segment,Candidate,Potential booking-time information; verify conservatively
+distribution_channel,Candidate,Potential booking-time information; verify conservatively
+is_repeated_guest,Candidate,Potential booking-time information; verify conservatively
+previous_cancellations,Candidate,Potential booking-time information; verify conservatively
+previous_bookings_not_canceled,Candidate,Potential booking-time information; verify conservatively
+reserved_room_type,Candidate,Potential booking-time information; verify conservatively
+assigned_room_type,Exclude/review,"Availability, amendments, identifiers or leakage uncertainty"
+booking_changes,Exclude/review,"Availability, amendments, identifiers or leakage uncertainty"
+deposit_type,Exclude/review,"Availability, amendments, identifiers or leakage uncertainty"
+agent,Exclude/review,"Availability, amendments, identifiers or leakage uncertainty"
+company,Exclude/review,"Availability, amendments, identifiers or leakage uncertainty"
+days_in_waiting_list,Exclude/review,"Availability, amendments, identifiers or leakage uncertainty"
+customer_type,Candidate,Potential booking-time information; verify conservatively
+adr,Revenue proxy,Historical rate may differ from booking-time offer
+required_car_parking_spaces,Exclude/review,"Availability, amendments, identifiers or leakage uncertainty"
+total_of_special_requests,Exclude/review,"Availability, amendments, identifiers or leakage uncertainty"
+reservation_status,Outcome only,Direct future outcome information
+reservation_status_date,Outcome only,Direct future outcome information

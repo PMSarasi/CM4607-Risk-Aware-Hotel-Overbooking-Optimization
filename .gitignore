@@ -1,0 +1,40 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+
+# Jupyter notebook checkpoints
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+
+# Local IDE settings
+.vscode/
+.idea/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Temporary and log files
+*.tmp
+*.log
+
+# Operating system files and shortcuts
+.DS_Store
+Thumbs.db
+desktop.ini
+*.lnk
+
+# Coursework submission archives
+/CM4607_Software*.zip
+
+# Temporary Microsoft Office files
+~$*

@@ -1,0 +1,7 @@
+room,population,expected,reconstructed,nonnegative,ends_at_zero
+A,requested,178479,178479,True,True
+A,non_canceled,99634,99634,True,True
+D,requested,41062,41062,True,True
+D,non_canceled,25485,25485,True,True
+F,requested,5879,5879,True,True
+F,non_canceled,3130,3130,True,True

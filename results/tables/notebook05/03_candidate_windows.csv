@@ -1,0 +1,5 @@
+start_date,eligible_records,room_counts,eligible_for_selection
+2017-04-01,228,"{'A': 185, 'D': 28, 'F': 15}",True
+2017-05-01,551,"{'A': 421, 'D': 114, 'F': 16}",True
+2017-06-01,632,"{'A': 485, 'D': 124, 'F': 23}",True
+2017-07-01,284,"{'A': 251, 'D': 28, 'F': 5}",True

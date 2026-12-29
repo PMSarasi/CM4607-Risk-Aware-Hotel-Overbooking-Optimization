@@ -1,0 +1,4 @@
+instance,strategy,accepted,mean_profit,gain_pct,worst_risk_upper,all_show_feasible
+low,Conservative,100,13280.297805000002,0.0,0.0013901450946266134,True
+moderate,Robust GA,90,11822.156595,2.632073481764685,0.0013901450946266134,True
+high,Robust GA,80,10269.367695,1.8681853594983089,0.0013901450946266134,True

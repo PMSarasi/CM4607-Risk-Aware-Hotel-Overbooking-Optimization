@@ -1,0 +1,24 @@
+instance,strategy,accepted,excess_room_nights,all_show_feasible
+low,Fixed 10%,100,0,True
+low,Conservative,100,0,True
+low,Original GA,100,0,True
+low,Improved GA,100,0,True
+low,Greedy,100,0,True
+low,Robust GA,100,0,True
+low,Robust greedy,100,0,True
+moderate,Fixed 10%,93,4,False
+moderate,Conservative,91,0,True
+moderate,Original GA,92,6,False
+moderate,Improved GA,92,5,False
+moderate,Greedy,93,5,False
+moderate,Extended greedy,93,5,False
+moderate,Robust GA,90,0,True
+moderate,Robust greedy,91,0,True
+high,Fixed 10%,83,5,False
+high,Conservative,80,0,True
+high,Original GA,82,7,False
+high,Improved GA,79,2,False
+high,Greedy,82,1,False
+high,Extended greedy,83,2,False
+high,Robust GA,80,0,True
+high,Robust greedy,80,0,True

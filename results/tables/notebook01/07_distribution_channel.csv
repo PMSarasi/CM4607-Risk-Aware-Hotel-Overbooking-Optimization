@@ -1,0 +1,6 @@
+distribution_channel,bookings,canceled,not_canceled,cancellation_pct
+Corporate,3408,786,2622,23.06338028169014
+Direct,6780,1232,5548,18.171091445427727
+GDS,193,37,156,19.17098445595855
+TA/TO,68945,31043,37902,45.02574515918486
+Undefined,4,4,0,100.0

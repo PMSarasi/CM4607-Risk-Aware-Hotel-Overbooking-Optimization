@@ -1,0 +1,16 @@
+check,passed
+original shape,True
+city count,True
+total cancellations,True
+city cancellations,True
+hotel reconciliation,True
+room reconciliation,True
+selected room count,True
+identical row count,True
+city identical row count,True
+multi-night share,True
+outcome timing,True
+room-night reconciliation,True
+occupancy nonnegative,True
+occupancy closes,True
+raw integrity,True

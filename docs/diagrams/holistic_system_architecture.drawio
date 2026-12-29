@@ -1,0 +1,83 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net">
+  <diagram name="Holistic architecture" id="holistic-final">
+    <mxGraphModel page="1" pageWidth="950" pageHeight="1250" grid="1" gridSize="10" background="#ffffff">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" value="&lt;b&gt;Risk-Aware Multi-Period Hotel Overbooking Optimization&lt;/b&gt;&lt;br&gt;Holistic AI System Architecture" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=none;strokeColor=none;fontColor=#192b46;fontFamily=Arial;fontSize=20;spacing=5;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="15" y="5" width="920" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="data" value="&lt;b&gt;Historical hotel booking dataset&lt;/b&gt;&lt;br&gt;119,390 historical reservations" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#edf2f7;strokeColor=#8290a3;fontColor=#192b46;fontFamily=Arial;fontSize=15;spacing=5;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="237.5" y="87.5" width="475" height="81.25" as="geometry" />
+        </mxCell>
+        <mxCell id="prep" value="&lt;b&gt;Data preparation and feature engineering&lt;/b&gt;&lt;br&gt;Operational filtering and temporal partitions" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#e8f0fc;strokeColor=#8290a3;fontColor=#192b46;fontFamily=Arial;fontSize=15;spacing=5;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="237.5" y="207.5" width="475" height="81.25" as="geometry" />
+        </mxCell>
+        <mxCell id="ml" value="&lt;b&gt;Machine learning and probability calibration&lt;/b&gt;&lt;br&gt;Random Forest + Sigmoid&lt;br&gt;Cancellation and show-up probabilities" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#e8f0fc;strokeColor=#8290a3;fontColor=#192b46;fontFamily=Arial;fontSize=15;spacing=5;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="237.5" y="327.5" width="475" height="95.0" as="geometry" />
+        </mxCell>
+        <mxCell id="sim" value="&lt;b&gt;Hotel environment and Monte Carlo simulation&lt;/b&gt;&lt;br&gt;14-night horizon · 100 candidates&lt;br&gt;Low, moderate and high demand pressure&lt;br&gt;Four uncertainty conditions" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#fff2dc;strokeColor=#8290a3;fontColor=#192b46;fontFamily=Arial;fontSize=15;spacing=5;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="237.5" y="461.25" width="475" height="112.5" as="geometry" />
+        </mxCell>
+        <mxCell id="ga" value="&lt;b&gt;Robust risk-aware genetic algorithm&lt;/b&gt;&lt;br&gt;Binary reservation acceptance decisions&lt;br&gt;Expected contribution and relocation risk&lt;br&gt;1,000 optimization scenarios per condition" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#eee8fa;strokeColor=#8290a3;fontColor=#192b46;fontFamily=Arial;fontSize=15;spacing=5;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="237.5" y="612.5" width="475" height="112.5" as="geometry" />
+        </mxCell>
+        <mxCell id="approval" value="&lt;b&gt;Independent policy approval&lt;/b&gt;&lt;br&gt;Financial improvement and risk compliance&lt;br&gt;5,000 fresh scenarios per condition" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#fff2dc;strokeColor=#8290a3;fontColor=#192b46;fontFamily=Arial;fontSize=15;spacing=5;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="237.5" y="763.75" width="475" height="100.0" as="geometry" />
+        </mxCell>
+        <mxCell id="audit" value="&lt;b&gt;Independent final audit&lt;/b&gt;&lt;br&gt;Frozen policy · 5,000 separate scenarios per condition&lt;br&gt;Adjusted relocation risk upper bound ≤ 5%" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#fff2dc;strokeColor=#8290a3;fontColor=#192b46;fontFamily=Arial;fontSize=15;spacing=5;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="237.5" y="902.5" width="475" height="112.5" as="geometry" />
+        </mxCell>
+        <mxCell id="decision" value="&lt;b&gt;Hotel decision support&lt;/b&gt;&lt;br&gt;Approved reservation-level&lt;br&gt;accept/reject recommendations" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#e1f3e7;strokeColor=#8290a3;fontColor=#192b46;fontFamily=Arial;fontSize=15;spacing=5;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="237.5" y="1071.25" width="475" height="95.0" as="geometry" />
+        </mxCell>
+        <mxCell id="data-prep" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeWidth=1.5;strokeColor=#64748b;fontColor=#64748b;fontSize=13;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="data" target="prep">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="prep-ml" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeWidth=1.5;strokeColor=#64748b;fontColor=#64748b;fontSize=13;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="prep" target="ml">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ml-sim" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeWidth=1.5;strokeColor=#64748b;fontColor=#64748b;fontSize=13;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="ml" target="sim">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="sim-ga" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeWidth=1.5;strokeColor=#64748b;fontColor=#64748b;fontSize=13;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="sim" target="ga">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ga-approval" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeWidth=1.5;strokeColor=#64748b;fontColor=#64748b;fontSize=13;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="ga" target="approval">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="approval-audit" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeWidth=1.5;strokeColor=#64748b;fontColor=#64748b;fontSize=13;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="approval" target="audit">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="audit-decision" value="Audit passed" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeWidth=1.5;strokeColor=#15803d;fontColor=#15803d;fontSize=13;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="audit" target="decision">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ops" value="&lt;b&gt;Operational assumptions&lt;/b&gt;&lt;br&gt;Room capacity&lt;br&gt;Existing commitments&lt;br&gt;Rates and costs" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#f8fafc;strokeColor=#8290a3;fontColor=#192b46;fontFamily=Arial;fontSize=13;spacing=5;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="8.75" y="467.5" width="203.75" height="102.5" as="geometry" />
+        </mxCell>
+        <mxCell id="settings" value="&lt;b&gt;Optimization settings&lt;/b&gt;&lt;br&gt;Evolutionary parameters&lt;br&gt;Internal risk threshold&lt;br&gt;Operational risk threshold" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#f8fafc;strokeColor=#8290a3;fontColor=#192b46;fontFamily=Arial;fontSize=13;spacing=5;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="737.5" y="618.75" width="203.75" height="102.5" as="geometry" />
+        </mxCell>
+        <mxCell id="baseline" value="&lt;b&gt;Conservative policy&lt;/b&gt;&lt;br&gt;Baseline and fallback" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#f8fafc;strokeColor=#8290a3;fontColor=#192b46;fontFamily=Arial;fontSize=13;spacing=5;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="8.75" y="765.0" width="203.75" height="87.5" as="geometry" />
+        </mxCell>
+        <mxCell id="fail" value="&lt;b&gt;Audit failed&lt;/b&gt;&lt;br&gt;Withhold recommendations" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#fce8e8;strokeColor=#b45353;fontColor=#192b46;fontFamily=Arial;fontSize=13;spacing=5;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="737.5" y="907.5" width="203.75" height="87.5" as="geometry" />
+        </mxCell>
+        <mxCell id="ops-sim" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeWidth=1.5;strokeColor=#64748b;fontColor=#64748b;fontSize=13;labelBackgroundColor=#ffffff;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" edge="1" parent="1" source="ops" target="sim">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="settings-ga" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeWidth=1.5;strokeColor=#64748b;fontColor=#64748b;fontSize=13;labelBackgroundColor=#ffffff;exitX=0;exitY=0.5;entryX=1;entryY=0.5;" edge="1" parent="1" source="settings" target="ga">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="baseline-approval" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeWidth=1.5;strokeColor=#64748b;fontColor=#64748b;fontSize=13;labelBackgroundColor=#ffffff;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" edge="1" parent="1" source="baseline" target="approval">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="audit-fail" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeWidth=1.5;strokeColor=#b45353;fontColor=#b45353;fontSize=13;labelBackgroundColor=#ffffff;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" edge="1" parent="1" source="audit" target="fail">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
